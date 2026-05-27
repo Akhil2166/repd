@@ -1,0 +1,6 @@
+{
+  "name": "Dentiq",
+  "description": "An immersive, stunning dental clinic website featuring interactive procedural 3D elements, detailed anatomy explorers, and custom scroll-triggered dental visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
